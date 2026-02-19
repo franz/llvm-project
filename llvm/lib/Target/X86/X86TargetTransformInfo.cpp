@@ -134,7 +134,7 @@ std::optional<unsigned> X86TTIImpl::getCacheSize(
     //   - Broadwell
     //   - Skylake
     //   - Kabylake
-    return 256 * 1024; // 256 KiB
+    return 512 * 1024; // 512 KiB
   }
 
   llvm_unreachable("Unknown TargetTransformInfo::CacheLevel");
@@ -6185,17 +6185,18 @@ int X86TTIImpl::getGatherOverhead() const {
   // to the Load operation. "2" is the number provided by Intel architects. This
   // parameter is used for cost estimation of Gather Op and comparison with
   // other alternatives.
-  // TODO: Remove the explicit hasAVX512()?, That would mean we would only
-  // enable gather with a -march.
-  if (ST->hasAVX512() || (ST->hasAVX2() && ST->hasFastGather()))
-    return 2;
+
+  if (ST->hasAVX512())
+    return 32;
+  if (ST->hasAVX2() && ST->hasFastGather())
+    return 8;
 
   return 1024;
 }
 
 int X86TTIImpl::getScatterOverhead() const {
   if (ST->hasAVX512())
-    return 2;
+    return 32;
 
   return 1024;
 }
