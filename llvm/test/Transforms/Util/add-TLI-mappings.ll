@@ -9,10 +9,22 @@
 ; RUN: opt -mtriple=aarch64-unknown-linux-gnu -vector-library=ArmPL -passes=inject-tli-mappings -S < %s | FileCheck %s  --check-prefixes=COMMON,ARMPL
 
 ; COMMON-LABEL: @llvm.compiler.used = appending global
-; SVML-SAME:        [6 x ptr] [
+; SVML-SAME:        [18 x ptr] [
 ; SVML-SAME:          ptr @__svml_sin2,
 ; SVML-SAME:          ptr @__svml_sin4,
 ; SVML-SAME:          ptr @__svml_sin8,
+; SVML-SAME:          ptr @__svml_sincos2,
+; SVML-SAME:          ptr @__svml_sincos4,
+; SVML-SAME:          ptr @__svml_sincos8,
+; SVML-SAME:          ptr @__svml_sincospi2,
+; SVML-SAME:          ptr @__svml_sincospi4,
+; SVML-SAME:          ptr @__svml_sincospi8,
+; SVML-SAME:          ptr @__svml_sincosf4,
+; SVML-SAME:          ptr @__svml_sincosf8,
+; SVML-SAME:          ptr @__svml_sincosf16,
+; SVML-SAME:          ptr @__svml_sincospif4,
+; SVML-SAME:          ptr @__svml_sincospif8,
+; SVML-SAME:          ptr @__svml_sincospif16,
 ; SVML-SAME:          ptr @__svml_log10f4,
 ; SVML-SAME:          ptr @__svml_log10f8,
 ; SVML-SAME:          ptr @__svml_log10f16
