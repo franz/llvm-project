@@ -3845,6 +3845,201 @@ defset list<RuntimeLibcallImpl> MASSV_VECFUNCS = {
 //===----------------------------------------------------------------------===//
 
 defset list<RuntimeLibcallImpl> SVML_VECFUNCS = {
+  def __svml_acos2 : RuntimeLibcallImpl<ACOS_V2F64>;
+  def __svml_acos4 : RuntimeLibcallImpl<ACOS_V4F64>;
+  def __svml_acos8 : RuntimeLibcallImpl<ACOS_V8F64>;
+  def __svml_acosf16 : RuntimeLibcallImpl<ACOS_V16F32>;
+  def __svml_acosf4 : RuntimeLibcallImpl<ACOS_V4F32>;
+  def __svml_acosf8 : RuntimeLibcallImpl<ACOS_V8F32>;
+
+  def __svml_acosh2 : RuntimeLibcallImpl<ACOSH_V2F64>;
+  def __svml_acosh4 : RuntimeLibcallImpl<ACOSH_V4F64>;
+  def __svml_acosh8 : RuntimeLibcallImpl<ACOSH_V8F64>;
+  def __svml_acoshf16 : RuntimeLibcallImpl<ACOSH_V16F32>;
+  def __svml_acoshf4 : RuntimeLibcallImpl<ACOSH_V4F32>;
+  def __svml_acoshf8 : RuntimeLibcallImpl<ACOSH_V8F32>;
+
+  def __svml_asin2 : RuntimeLibcallImpl<ASIN_V2F64>;
+  def __svml_asin4 : RuntimeLibcallImpl<ASIN_V4F64>;
+  def __svml_asin8 : RuntimeLibcallImpl<ASIN_V8F64>;
+  def __svml_asinf16 : RuntimeLibcallImpl<ASIN_V16F32>;
+  def __svml_asinf4 : RuntimeLibcallImpl<ASIN_V4F32>;
+  def __svml_asinf8 : RuntimeLibcallImpl<ASIN_V8F32>;
+  def __svml_asinh2 : RuntimeLibcallImpl<ASINH_V2F64>;
+  def __svml_asinh4 : RuntimeLibcallImpl<ASINH_V4F64>;
+  def __svml_asinh8 : RuntimeLibcallImpl<ASINH_V8F64>;
+  def __svml_asinhf16 : RuntimeLibcallImpl<ASINH_V16F32>;
+  def __svml_asinhf4 : RuntimeLibcallImpl<ASINH_V4F32>;
+  def __svml_asinhf8 : RuntimeLibcallImpl<ASINH_V8F32>;
+
+  def __svml_atan2 : RuntimeLibcallImpl<ATAN_V2F64>;
+  def __svml_atan4 : RuntimeLibcallImpl<ATAN_V4F64>;
+  def __svml_atan8 : RuntimeLibcallImpl<ATAN_V8F64>;
+  def __svml_atanf16 : RuntimeLibcallImpl<ATAN_V16F32>;
+  def __svml_atanf4 : RuntimeLibcallImpl<ATAN_V4F32>;
+  def __svml_atanf8 : RuntimeLibcallImpl<ATAN_V8F32>;
+
+  def __svml_atan22 : RuntimeLibcallImpl<ATAN2_V2F64>;
+  def __svml_atan24 : RuntimeLibcallImpl<ATAN2_V4F64>;
+  def __svml_atan28 : RuntimeLibcallImpl<ATAN2_V8F64>;
+  def __svml_atan2f16 : RuntimeLibcallImpl<ATAN2_V16F32>;
+  def __svml_atan2f4 : RuntimeLibcallImpl<ATAN2_V4F32>;
+  def __svml_atan2f8 : RuntimeLibcallImpl<ATAN2_V8F32>;
+
+  def __svml_atanh2 : RuntimeLibcallImpl<ATANH_V2F64>;
+  def __svml_atanh4 : RuntimeLibcallImpl<ATANH_V4F64>;
+  def __svml_atanh8 : RuntimeLibcallImpl<ATANH_V8F64>;
+  def __svml_atanhf16 : RuntimeLibcallImpl<ATANH_V16F32>;
+  def __svml_atanhf4 : RuntimeLibcallImpl<ATANH_V4F32>;
+  def __svml_atanhf8 : RuntimeLibcallImpl<ATANH_V8F32>;
+
+  def __svml_cbrt2 : RuntimeLibcallImpl<CBRT_V2F64>;
+  def __svml_cbrt4 : RuntimeLibcallImpl<CBRT_V4F64>;
+  def __svml_cbrt8 : RuntimeLibcallImpl<CBRT_V8F64>;
+  def __svml_cbrtf16 : RuntimeLibcallImpl<CBRT_V16F32>;
+  def __svml_cbrtf4 : RuntimeLibcallImpl<CBRT_V4F32>;
+  def __svml_cbrtf8 : RuntimeLibcallImpl<CBRT_V8F32>;
+
+  def __svml_copysign2 : RuntimeLibcallImpl<COPYSIGN_V2F64>;
+  def __svml_copysign4 : RuntimeLibcallImpl<COPYSIGN_V4F64>;
+  def __svml_copysign8 : RuntimeLibcallImpl<COPYSIGN_V8F64>;
+  def __svml_copysignf16 : RuntimeLibcallImpl<COPYSIGN_V16F32>;
+  def __svml_copysignf4 : RuntimeLibcallImpl<COPYSIGN_V4F32>;
+  def __svml_copysignf8 : RuntimeLibcallImpl<COPYSIGN_V8F32>;
+
+  def __svml_cosh2 : RuntimeLibcallImpl<COSH_V2F64>;
+  def __svml_cosh4 : RuntimeLibcallImpl<COSH_V4F64>;
+  def __svml_cosh8 : RuntimeLibcallImpl<COSH_V8F64>;
+  def __svml_coshf16 : RuntimeLibcallImpl<COSH_V16F32>;
+  def __svml_coshf4 : RuntimeLibcallImpl<COSH_V4F32>;
+  def __svml_coshf8 : RuntimeLibcallImpl<COSH_V8F32>;
+
+  def __svml_cospi2 : RuntimeLibcallImpl<COSPI_V2F64>;
+  def __svml_cospi4 : RuntimeLibcallImpl<COSPI_V4F64>;
+  def __svml_cospi8 : RuntimeLibcallImpl<COSPI_V8F64>;
+  def __svml_cospif16 : RuntimeLibcallImpl<COSPI_V16F32>;
+  def __svml_cospif4 : RuntimeLibcallImpl<COSPI_V4F32>;
+  def __svml_cospif8 : RuntimeLibcallImpl<COSPI_V8F32>;
+
+  def __svml_erf2 : RuntimeLibcallImpl<ERF_V2F64>;
+  def __svml_erf4 : RuntimeLibcallImpl<ERF_V4F64>;
+  def __svml_erf8 : RuntimeLibcallImpl<ERF_V8F64>;
+  def __svml_erff16 : RuntimeLibcallImpl<ERF_V16F32>;
+  def __svml_erff4 : RuntimeLibcallImpl<ERF_V4F32>;
+  def __svml_erff8 : RuntimeLibcallImpl<ERF_V8F32>;
+
+  def __svml_erfc2 : RuntimeLibcallImpl<ERFC_V2F64>;
+  def __svml_erfc4 : RuntimeLibcallImpl<ERFC_V4F64>;
+  def __svml_erfc8 : RuntimeLibcallImpl<ERFC_V8F64>;
+  def __svml_erfcf16 : RuntimeLibcallImpl<ERFC_V16F32>;
+  def __svml_erfcf4 : RuntimeLibcallImpl<ERFC_V4F32>;
+  def __svml_erfcf8 : RuntimeLibcallImpl<ERFC_V8F32>;
+
+  def __svml_exp102 : RuntimeLibcallImpl<EXP10_V2F64>;
+  def __svml_exp104 : RuntimeLibcallImpl<EXP10_V4F64>;
+  def __svml_exp108 : RuntimeLibcallImpl<EXP10_V8F64>;
+  def __svml_exp10f16 : RuntimeLibcallImpl<EXP10_V16F32>;
+  def __svml_exp10f4 : RuntimeLibcallImpl<EXP10_V4F32>;
+  def __svml_exp10f8 : RuntimeLibcallImpl<EXP10_V8F32>;
+
+  def __svml_expm12 : RuntimeLibcallImpl<EXPM1_V2F64>;
+  def __svml_expm14 : RuntimeLibcallImpl<EXPM1_V4F64>;
+  def __svml_expm18 : RuntimeLibcallImpl<EXPM1_V8F64>;
+  def __svml_expm1f16 : RuntimeLibcallImpl<EXPM1_V16F32>;
+  def __svml_expm1f4 : RuntimeLibcallImpl<EXPM1_V4F32>;
+  def __svml_expm1f8 : RuntimeLibcallImpl<EXPM1_V8F32>;
+
+  def __svml_fdim2 : RuntimeLibcallImpl<FDIM_V2F64>;
+  def __svml_fdim4 : RuntimeLibcallImpl<FDIM_V4F64>;
+  def __svml_fdim8 : RuntimeLibcallImpl<FDIM_V8F64>;
+  def __svml_fdimf16 : RuntimeLibcallImpl<FDIM_V16F32>;
+  def __svml_fdimf4 : RuntimeLibcallImpl<FDIM_V4F32>;
+  def __svml_fdimf8 : RuntimeLibcallImpl<FDIM_V8F32>;
+
+  def __svml_fmax2 : RuntimeLibcallImpl<FMAX_V2F64>;
+  def __svml_fmax4 : RuntimeLibcallImpl<FMAX_V4F64>;
+  def __svml_fmax8 : RuntimeLibcallImpl<FMAX_V8F64>;
+  def __svml_fmaxf16 : RuntimeLibcallImpl<FMAX_V16F32>;
+  def __svml_fmaxf4 : RuntimeLibcallImpl<FMAX_V4F32>;
+  def __svml_fmaxf8 : RuntimeLibcallImpl<FMAX_V8F32>;
+
+  def __svml_fmin2 : RuntimeLibcallImpl<FMIN_V2F64>;
+  def __svml_fmin4 : RuntimeLibcallImpl<FMIN_V4F64>;
+  def __svml_fmin8 : RuntimeLibcallImpl<FMIN_V8F64>;
+  def __svml_fminf16 : RuntimeLibcallImpl<FMIN_V16F32>;
+  def __svml_fminf4 : RuntimeLibcallImpl<FMIN_V4F32>;
+  def __svml_fminf8 : RuntimeLibcallImpl<FMIN_V8F32>;
+
+  def __svml_fmod2 : RuntimeLibcallImpl<REM_V2F64>;
+  def __svml_fmod4 : RuntimeLibcallImpl<REM_V4F64>;
+  def __svml_fmod8 : RuntimeLibcallImpl<REM_V8F64>;
+  def __svml_fmodf16 : RuntimeLibcallImpl<REM_V16F32>;
+  def __svml_fmodf4 : RuntimeLibcallImpl<REM_V4F32>;
+  def __svml_fmodf8 : RuntimeLibcallImpl<REM_V8F32>;
+
+  def __svml_hypot2 : RuntimeLibcallImpl<HYPOT_V2F64>;
+  def __svml_hypot4 : RuntimeLibcallImpl<HYPOT_V4F64>;
+  def __svml_hypot8 : RuntimeLibcallImpl<HYPOT_V8F64>;
+  def __svml_hypotf16 : RuntimeLibcallImpl<HYPOT_V16F32>;
+  def __svml_hypotf4 : RuntimeLibcallImpl<HYPOT_V4F32>;
+  def __svml_hypotf8 : RuntimeLibcallImpl<HYPOT_V8F32>;
+
+  def __svml_ldexp2 : RuntimeLibcallImpl<LDEXP_V2F64>;
+  def __svml_ldexp4 : RuntimeLibcallImpl<LDEXP_V4F64>;
+  def __svml_ldexp8 : RuntimeLibcallImpl<LDEXP_V8F64>;
+  def __svml_ldexpf16 : RuntimeLibcallImpl<LDEXP_V16F32>;
+  def __svml_ldexpf4 : RuntimeLibcallImpl<LDEXP_V4F32>;
+  def __svml_ldexpf8 : RuntimeLibcallImpl<LDEXP_V8F32>;
+
+  def __svml_log1p2 : RuntimeLibcallImpl<LOG1P_V2F64>;
+  def __svml_log1p4 : RuntimeLibcallImpl<LOG1P_V4F64>;
+  def __svml_log1p8 : RuntimeLibcallImpl<LOG1P_V8F64>;
+  def __svml_log1pf16 : RuntimeLibcallImpl<LOG1P_V16F32>;
+  def __svml_log1pf4 : RuntimeLibcallImpl<LOG1P_V4F32>;
+  def __svml_log1pf8 : RuntimeLibcallImpl<LOG1P_V8F32>;
+
+  def __svml_nextafter2 : RuntimeLibcallImpl<NEXTAFTER_V2F64>;
+  def __svml_nextafter4 : RuntimeLibcallImpl<NEXTAFTER_V4F64>;
+  def __svml_nextafter8 : RuntimeLibcallImpl<NEXTAFTER_V8F64>;
+  def __svml_nextafterf16 : RuntimeLibcallImpl<NEXTAFTER_V16F32>;
+  def __svml_nextafterf4 : RuntimeLibcallImpl<NEXTAFTER_V4F32>;
+  def __svml_nextafterf8 : RuntimeLibcallImpl<NEXTAFTER_V8F32>;
+
+  def __svml_sincos2 : RuntimeLibcallImpl<SINCOS_V2F64>;
+  def __svml_sincos4 : RuntimeLibcallImpl<SINCOS_V4F64>;
+  def __svml_sincos8 : RuntimeLibcallImpl<SINCOS_V8F64>;
+  def __svml_sincosf16 : RuntimeLibcallImpl<SINCOS_V16F32>;
+  def __svml_sincosf4 : RuntimeLibcallImpl<SINCOS_V4F32>;
+  def __svml_sincosf8 : RuntimeLibcallImpl<SINCOS_V8F32>;
+
+  def __svml_sincospi2 : RuntimeLibcallImpl<SINCOSPI_V2F64>;
+  def __svml_sincospi4 : RuntimeLibcallImpl<SINCOSPI_V4F64>;
+  def __svml_sincospi8 : RuntimeLibcallImpl<SINCOSPI_V8F64>;
+  def __svml_sincospif16 : RuntimeLibcallImpl<SINCOSPI_V16F32>;
+  def __svml_sincospif4 : RuntimeLibcallImpl<SINCOSPI_V4F32>;
+  def __svml_sincospif8 : RuntimeLibcallImpl<SINCOSPI_V8F32>;
+
+  def __svml_sinpi2 : RuntimeLibcallImpl<SINPI_V2F64>;
+  def __svml_sinpi4 : RuntimeLibcallImpl<SINPI_V4F64>;
+  def __svml_sinpi8 : RuntimeLibcallImpl<SINPI_V8F64>;
+  def __svml_sinpif16 : RuntimeLibcallImpl<SINPI_V16F32>;
+  def __svml_sinpif4 : RuntimeLibcallImpl<SINPI_V4F32>;
+  def __svml_sinpif8 : RuntimeLibcallImpl<SINPI_V8F32>;
+
+  def __svml_sinh2 : RuntimeLibcallImpl<SINH_V2F64>;
+  def __svml_sinh4 : RuntimeLibcallImpl<SINH_V4F64>;
+  def __svml_sinh8 : RuntimeLibcallImpl<SINH_V8F64>;
+  def __svml_sinhf16 : RuntimeLibcallImpl<SINH_V16F32>;
+  def __svml_sinhf4 : RuntimeLibcallImpl<SINH_V4F32>;
+  def __svml_sinhf8 : RuntimeLibcallImpl<SINH_V8F32>;
+
+  def __svml_tanh2 : RuntimeLibcallImpl<TANH_V2F64>;
+  def __svml_tanh4 : RuntimeLibcallImpl<TANH_V4F64>;
+  def __svml_tanh8 : RuntimeLibcallImpl<TANH_V8F64>;
+  def __svml_tanhf16 : RuntimeLibcallImpl<TANH_V16F32>;
+  def __svml_tanhf4 : RuntimeLibcallImpl<TANH_V4F32>;
+  def __svml_tanhf8 : RuntimeLibcallImpl<TANH_V8F32>;
+
   def __svml_cos2 : RuntimeLibcallImpl<COS_V2F64>;
   def __svml_cos4 : RuntimeLibcallImpl<COS_V4F64>;
   def __svml_cos8 : RuntimeLibcallImpl<COS_V8F64>;
